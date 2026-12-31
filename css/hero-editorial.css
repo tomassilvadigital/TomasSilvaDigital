@@ -1,0 +1,17 @@
+/* TSD — homepage: composição editorial, sem elementos decorativos sobre a foto. */
+#hero { background:#f7f6f3; color:#171719; isolation:isolate; }
+#hero .hero-background { pointer-events:none; }
+#hero .blur { display:none; }
+#hero .hero { grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(28px,5vw,76px); padding-top:clamp(52px,7vw,100px); padding-bottom:clamp(52px,7vw,100px); }
+#hero .hero-content { min-width:0; }
+#hero .hero-content h1 { font-family:Poppins,Arial,sans-serif; font-size:clamp(2.6rem,5.1vw,5.3rem); font-weight:700; line-height:1.07; letter-spacing:-.045em; color:#171719; margin:0 0 24px; text-wrap:initial; }
+#hero .hero-content h1 span { color:#b71c1c; }
+#hero .hero-content p { color:#444; font-size:clamp(1rem,1.3vw,1.16rem); line-height:1.65; margin:0 0 28px; max-width:42ch; }
+#hero .hero-buttons { display:flex; flex-wrap:wrap; gap:12px; }
+#hero .hero-image { min-width:0; overflow:hidden; border-radius:8px; position:relative; }
+#hero .hero-image img { display:block; width:100%; height:auto; aspect-ratio: 1.35; object-fit:cover; }
+#hero .floating-card { display:none!important; }
+#hero .hero-buttons .button { background:#b71c1c; color:white; }
+#hero .hero-buttons .button:hover { background:#951717; }
+@media(max-width: 900px) { #hero .hero { grid-template-columns:1fr; gap:30px; } #hero .hero-image img { aspect-ratio:1.65; } }
+@media(max-width: 575px) { #hero .hero { padding-top:40px; padding-bottom:40px; } #hero .hero-content h1 { font-size:clamp(2.35rem,10vw,3.3rem); } }
